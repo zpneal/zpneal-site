@@ -13,10 +13,10 @@
 
 .top-section {
     position: relative;
-    padding: 10rem 0;
+    padding: 5rem 0;
     background-position: center;
     background-size: cover;
-    height: 25rem;
+    height: 13rem;
 }
 
 .top-section h2 {
@@ -50,9 +50,9 @@ section header h2{
 }
 
 section .main-body{
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     font-weight: 200;
-    line-height: 2.4rem;
+    line-height: 1.7;
 }
 
 .bg-gradient-primary-to-secondary-light {
@@ -111,4 +111,26 @@ section .main-body{
 /* Let long URLs and DOIs wrap on narrow screens */
 section .main-body {
     overflow-wrap: anywhere;
+}
+
+/* Project names: same size in Current and Past */
+section .main-body h3 {
+    font-size: 1.45rem;
+}
+
+/* Publication lists: a little smaller than the descriptions */
+#current .main-body ul,
+#past .main-body details ul {
+    font-size: 0.95rem;
+}
+
+/* "Publications" toggles */
+section .main-body details {
+    margin-bottom: 1rem;
+}
+
+section .main-body summary {
+    cursor: pointer;
+    color: var(--h-title-color);
+    font-weight: 600;
 }
