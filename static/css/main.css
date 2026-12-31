@@ -13,10 +13,10 @@
 
 .top-section {
     position: relative;
-    padding: 5rem 0;
+    padding: 10rem 0;
     background-position: center;
     background-size: cover;
-    height: 13rem;
+    height: 25rem;
 }
 
 .top-section h2 {
@@ -50,9 +50,9 @@ section header h2{
 }
 
 section .main-body{
-    font-size: 1.1rem;
+    font-size: 1.3rem;
     font-weight: 200;
-    line-height: 1.7;
+    line-height: 2.4rem;
 }
 
 .bg-gradient-primary-to-secondary-light {
@@ -121,7 +121,7 @@ section .main-body h3 {
 /* Publication lists: a little smaller than the descriptions */
 #current .main-body ul,
 #past .main-body details ul {
-    font-size: 0.95rem;
+    font-size: 1.15rem;
 }
 
 /* "Publications" toggles */
