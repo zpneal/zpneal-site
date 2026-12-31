@@ -5,8 +5,8 @@ When a network is weighted (e.g., the strength of friendship) or very dense (e.g
 
 Key publications:
 * Neal, Z. P. (2026). backbone: An R package to extract network backbones. _PLOS One, 21_, e0349258. https://doi.org/10.1371/journal.pone.0349258
-​
-* Neal, Z. P., Domagalski, R., & Sagan, B. (2021). Comparing alternatives to the fixed degree sequence model for extracting the backbone of bipartite projections. _Scientific Reports, 11_, 23929. https://doi.org/10.1038/s41598-021-03238-3​
+
+* Neal, Z. P., Domagalski, R., & Sagan, B. (2021). Comparing alternatives to the fixed degree sequence model for extracting the backbone of bipartite projections. _Scientific Reports, 11_, 23929. https://doi.org/10.1038/s41598-021-03238-3
 
 * Neal, Z. P. (2014). The backbone of bipartite networks: Inferring relationships from co-authorship, co-sponsorship, co-attendance and other co-behaviors. _Social Networks, 39_, 84 – 97. https://doi.org/10.1016/j.socnet.2014.06.001
 
@@ -26,7 +26,7 @@ Key publications:
 * Neal, J. W. and Neal, Z. P. (2023). Prevalence, Age of Decision, and Interpersonal Warmth Judgements of Childfree Adults: Replication and Extensions. _PLOS One, 18_, e0283301. https://doi.org/10.1371/journal.pone.0283301 ([data](https://osf.io/dp8tx/))
 
 * Neal, Z. P. and Neal, J. W. (2024). A framework for studying adults who neither have nor want children. _The Family Journal, 32_, 121-130. https://doi.org/10.1177/10664807231198869  ([free version](https://psyarxiv.com/fa89m/), [data](https://osf.io/2krve/))
-​
+
 * Neal, J. W. and Neal, Z. P. (2025). Tracking types of non-parents in the United States. _Journal of Marriage and Family, 87_, 1747-1762. https://doi.org/10.1111/jomf.13097 ([data](https://osf.io/um2dk/))
 
-* Neal, Z. P. and Neal, J. W. (2026). Prevalence and predictors of childfree people in developing countries. _PLoS One, 20_, e0333906. https://doi.org/10.1371/journal.pone.0333906 ([data](https://osf.io/9zjax/))
+* Neal, Z. P. and Neal, J. W. (2025). Prevalence and predictors of childfree people in developing countries. _PLoS One, 20_, e0333906. https://doi.org/10.1371/journal.pone.0333906 ([data](https://osf.io/9zjax/))
